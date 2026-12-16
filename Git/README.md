@@ -46,6 +46,16 @@ This repository is a work in progress and will be updated weekly based on the in
 
 New topics, projects, screenshots, and learning outcomes will be added regularly to maintain a record of progress throughout the internship.
 
+## Feature Profile
+
+### About This Feature
+
+This section demonstrates how Git branches are used to develop new features independently.
+
+**Branch Name:** `feature-profile`
+
+**Purpose:** To practise creating, switching, modifying, committing and pushing changes using a separate Git branch.
+
 ---
 
 **GitHub:** https://github.com/sandy-sandeep-dev
