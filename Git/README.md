@@ -30,6 +30,7 @@ The internship follows a structured learning approach involving:
 - **Day-01, Day-02, etc.:** Daily learning notes and practical documentation.
 - **Screenshots:** Evidence of practical implementations and task completion.
 - **Project Folders:** Practical exercises and implementations completed during the internship.
+- **Day-03 - Remote Repositories and Branching:** Learning about Git remote repositories, cloning, pushing, pulling and branching.
 
 ## Current Progress
 
