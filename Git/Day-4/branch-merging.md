@@ -16,3 +16,7 @@ Day - 4 = branch merging
 ## Branch Update to create conflict
 
 This content was added from the feature branch.
+
+This content was added directly from the main branch.
+
+Both branch changes were reviewed and combined during merge conflict resolution.
