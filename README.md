@@ -31,6 +31,7 @@ The internship follows a structured learning approach involving:
 - **Screenshots:** Evidence of practical implementations and task completion.
 - **Project Folders:** Practical exercises and implementations completed during the internship.
 - **Day-03 - Remote Repositories and Branching:** Learning about Git remote repositories, cloning, pushing, pulling and branching.
+- **Day-04 - Branch Merging, Merge Conflict & Pull Request Workflow:** Learnt about Branch merging and conflicts which can occur during merging and how to resolve them along with Pull Request (PR) and Merging with PR. 
 
 ## Current Progress
 

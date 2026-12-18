@@ -1,52 +1,41 @@
 # SkillRev Internship – Learning & Development
 
-## Overview
+# Git & Github Overview
 
-This repository documents my learning journey and practical work as part of the SkillRev Internship Program.
+# Introduction to Git and GitHub
 
-The program focuses on developing technical knowledge, strengthening core development skills, and gaining practical experience through structured daily tasks, assignments, and hands-on exercises.
+## What is Git?
 
-## Objectives
+Git is a **distributed Version Control System (VCS)** used to track changes in source code and manage project files. It allows developers to maintain different versions of a project, compare changes, revert to previous versions, and collaborate efficiently.
 
-- Strengthen programming and technical fundamentals.
-- Develop practical problem-solving skills.
-- Understand industry-standard tools and development workflows.
-- Gain hands-on experience through practical assignments.
-- Maintain proper technical documentation and track learning progress.
-- Build consistency through regular practice and implementation.
+## What is GitHub?
 
-## Learning Approach
+GitHub is a **cloud-based platform** built around Git that allows developers to host, manage, and share their Git repositories online. It provides collaboration features such as pull requests, issues, code reviews, and project management.
 
-The internship follows a structured learning approach involving:
+## Difference Between Git and GitHub
 
-- Daily learning objectives and assigned tasks.
-- Conceptual understanding of technical topics.
-- Hands-on practical implementation.
-- Documentation of commands, concepts, and learnings.
-- Screenshots and other evidence of completed tasks.
+| Git | GitHub |
+|---|---|
+| A version control system. | A cloud-based code hosting platform. |
+| Works primarily on the local system. | Hosts repositories online. |
+| Tracks changes in files. | Helps developers share and collaborate on projects. |
+| Supports commits, branches, and merges. | Supports pull requests, issues, and code reviews. |
 
-## Repository Structure
+## Why are Git and GitHub Important?
 
-- **Day-01, Day-02, etc.:** Daily learning notes and practical documentation.
-- **Screenshots:** Evidence of practical implementations and task completion.
-- **Project Folders:** Practical exercises and implementations completed during the internship.
-- **Day-03 - Remote Repositories and Branching:** Learning about Git remote repositories, cloning, pushing, pulling and branching.
+- Track and manage changes in project files.
+- Maintain project history and previous versions.
+- Work with branches without affecting the main codebase.
+- Collaborate with other developers.
+- Share and manage projects through remote repositories.
 
-## Current Progress
+## Conclusion
 
-**Phase 1 – Core Foundations**
-
-Currently working on Week 1, focusing on Git, GitHub, version control, and development fundamentals.
-
-Further phases, topics, and practical implementations will be documented as the internship progresses.
-
-## Documentation & Updates
-
-This repository is a work in progress and will be updated weekly based on the internship schedule, learning flow, assigned tasks, and practical implementations.
-
-New topics, projects, screenshots, and learning outcomes will be added regularly to maintain a record of progress throughout the internship.
+Git and GitHub are essential tools in modern software development. Git helps developers manage code versions, while GitHub provides a platform to store, share, and collaborate on projects efficiently.
 
 ---
+
+**Linkedin:** [Sandeep Kumar](https://www.linkedin.com/in/sandeep-kumar-79497335a/)
 
 **GitHub:** https://github.com/sandy-sandeep-dev
 
