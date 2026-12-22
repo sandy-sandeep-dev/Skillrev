@@ -93,7 +93,8 @@ Used `if`, `elif` and `else` to execute code based on specified conditions.
 
 Created the main `README.md` file inside the Python folder and added a brief introduction to Python.
 
-The remaining README sections are still pending. I will continue updating it regularly and aim to complete the documentation by the end of this week, alongside the completion of the Python learning module.
+The remaining README sections are still pending. I will continue updating it regularly and aim to complete
+the documentation by the end of this week, alongside the completion of the Python learning module.
 
 
 

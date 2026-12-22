@@ -1,7 +1,57 @@
-Python – Zero to Hero
+# Python – Zero to Hero
 
-Introduction
+## Introduction
 
 Python is a high-level, interpreted, general-purpose programming language known for its simple syntax and readability. It is widely used in various fields, including software development, web development, automation, data science, Artificial Intelligence and Machine Learning.
 
 Python provides a large collection of built-in libraries and frameworks that make programming easier and more efficient.
+
+## Objectives
+
+- Understand Python fundamentals and programming concepts.
+- Develop problem-solving and logical thinking skills.
+- Practise Python through hands-on programs and assignments.
+- Learn to write clean, readable and reusable code.
+- Build a strong foundation for Artificial Intelligence and Machine Learning.
+
+## Folder Structure
+
+```text
+Python/
+│
+├── README.md
+│
+└── Day-1/
+    ├── Notes/
+    ├── Programs/
+    │   ├── Practice/
+    │   └── Assignments/
+    └── Screenshots/
+```
+
+## Learning Progress
+
+| Day | Topics | Status |
+|---|---|---|
+| Day 1 | Python Introduction, Environment Setup, Variables, Data Types, Operators and Conditional Statements | Completed |
+|Day 2 | Conditional Statements, Loops and Debugging | Completed |
+
+## Tools Used
+
+- Python
+- Visual Studio Code
+- Python Virtual Environment
+- Git and GitHub
+
+## Learning Approach
+
+This section contains daily learning notes, practical exercises, assignments and screenshots completed as
+part of the Python learning journey.
+
+-----
+
+**Linkedin:** [Sandeep Kumar](https://www.linkedin.com/in/sandeep-kumar-79497335a/)
+
+**GitHub:** https://github.com/sandy-sandeep-dev
+
+*Learning, Practising, Building and Improving.*
