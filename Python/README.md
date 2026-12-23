@@ -38,15 +38,15 @@ Python/
 │
 └── Remaining Days/
     └── ...
-
+```
 
 ## Learning Progress
 
 | Day | Topics | Status |
 |---|---|---|
 | Day 1 | Python Introduction, Environment Setup, Variables, Data Types, Operators and Conditional Statements | Completed |
-|Day 2 | Conditional Statements, Loops and Debugging | Completed |
-|Day 3| Functions, Object-Oriented Programming and Python Data Structures | Completed |
+| Day 2 | Conditional Statements, Loops and Debugging | Completed |
+| Day 3 | Functions, Object-Oriented Programming and Python Data Structures | Completed |
 
 ## Tools Used
 
@@ -57,12 +57,11 @@ Python/
 
 ## Learning Approach
 
-This section contains daily learning notes, practical exercises, assignments and screenshots completed as
-part of the Python learning journey.
+This section contains daily learning notes, practical exercises, assignments and screenshots completed as part of the Python learning journey.
 
 -----
 
-**Linkedin:** [Sandeep Kumar](https://www.linkedin.com/in/sandeep-kumar-79497335a/)
+**LinkedIn:** [Sandeep Kumar](https://www.linkedin.com/in/sandy-kumar-79497335a/)
 
 **GitHub:** https://github.com/sandy-sandeep-dev
 
