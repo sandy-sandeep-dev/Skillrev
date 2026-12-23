@@ -21,13 +21,24 @@ Python/
 │
 ├── README.md
 │
-└── Day-1/
-    ├── Notes/
-    ├── Programs/
-    │   ├── Practice/
-    │   └── Assignments/
-    └── Screenshots/
-```
+├── Day-1/
+│   ├── Notes/
+│   ├── Programs/
+│   │   ├── Practice/
+│   │   └── Assignments/
+│   └── Screenshots/
+│       ├── Practice/
+│       └── Assignments/
+│
+├── Day-2/
+│   └── ...
+│
+├── Day-3/
+│   └── ...
+│
+└── Remaining Days/
+    └── ...
+
 
 ## Learning Progress
 
@@ -35,6 +46,7 @@ Python/
 |---|---|---|
 | Day 1 | Python Introduction, Environment Setup, Variables, Data Types, Operators and Conditional Statements | Completed |
 |Day 2 | Conditional Statements, Loops and Debugging | Completed |
+|Day 3| Functions, Object-Oriented Programming and Python Data Structures | Completed |
 
 ## Tools Used
 
