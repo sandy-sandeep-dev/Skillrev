@@ -1,0 +1,5 @@
+Hello, my name is SkillRev.
+You can contact me at skill@gmail.com.
+For business enquiries, email us at skillrevsupport@example.com.
+Invalid email: skill@com
+Another email: skillrev123@yahoo.com
