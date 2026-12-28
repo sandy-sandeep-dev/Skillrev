@@ -47,6 +47,9 @@ Python/
 | Day 1 | Python Introduction, Environment Setup, Variables, Data Types, Operators and Conditional Statements | Completed |
 | Day 2 | Conditional Statements, Loops and Debugging | Completed |
 | Day 3 | Functions, Object-Oriented Programming and Python Data Structures | Completed |
+| Day 4 | File Handling, Exception Handling, Regular Expressions and Automation | Completed |
+| Day 5 | Data Handling with Pandas and NumPy, Introduction to DSA and Big O Notation | Completed |
+
 
 ## Tools Used
 
@@ -54,10 +57,21 @@ Python/
 - Visual Studio Code
 - Python Virtual Environment
 - Git and GitHub
+- Pandas
+- Numpy
 
 ## Learning Approach
 
 This section contains daily learning notes, practical exercises, assignments and screenshots completed as part of the Python learning journey.
+
+The learning approach focuses on:
+
+- Understanding concepts through practical implementation.
+- Practicing Python programs and assignments.
+- Debugging errors and improving problem-solving skills.
+- Applying Python libraries for data manipulation and analysis.
+- Understanding Data Structures, Algorithms and computational complexity.
+- Documenting daily learning progress and practical outputs.
 
 -----
 
