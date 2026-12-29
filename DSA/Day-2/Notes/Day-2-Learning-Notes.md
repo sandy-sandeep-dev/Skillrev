@@ -1,5 +1,5 @@
 # SkillRev Internship - Week 3 Day 2
-# Topic - Introduction to Data Structures and Algorithms and Big O Notation
+# Topic - Searching Algorithms and Linked Lists
 # Day & Date - Tuesday & 29-Dec-2026
 
 LEARNING OBJECTIVES
