@@ -48,7 +48,7 @@ Python/
 | Day 2 | Conditional Statements, Loops and Debugging | Completed |
 | Day 3 | Functions, Object-Oriented Programming and Python Data Structures | Completed |
 | Day 4 | File Handling, Exception Handling, Regular Expressions and Automation | Completed |
-| Day 5 | Data Handling with Pandas and NumPy, Introduction to DSA and Big O Notation | Completed |
+| Day 5 | Data Handling with Pandas and NumPy | Completed |
 
 
 ## Tools Used
