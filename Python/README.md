@@ -75,8 +75,20 @@ The learning approach focuses on:
 
 -----
 
-**LinkedIn:** [Sandeep Kumar](https://www.linkedin.com/in/sandy-kumar-79497335a/)
+# 👤 Author
 
-**GitHub:** https://github.com/sandy-sandeep-dev
+## Sandeep Kumar
 
-*Learning, Practising, Building and Improving.*
+**Artificial Intelligence and Machine Learning Enthusiast**
+
+**LinkedIn**
+
+https://www.linkedin.com/in/sandeep-kumar-79497335a/
+
+**GitHub**
+
+https://github.com/sandy-sandeep-dev
+
+---
+
+⭐ If you found this project helpful, consider giving it a **Star** on GitHub.

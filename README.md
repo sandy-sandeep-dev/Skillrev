@@ -49,6 +49,20 @@ New topics, projects, screenshots, and learning outcomes will be added regularly
 
 ---
 
-**GitHub:** https://github.com/sandy-sandeep-dev
+# 👤 Author
 
-*Learning, Practising, Building and Improving.*
+## Sandeep Kumar
+
+**Artificial Intelligence and Machine Learning Enthusiast**
+
+**LinkedIn**
+
+https://www.linkedin.com/in/sandeep-kumar-79497335a/
+
+**GitHub**
+
+https://github.com/sandy-sandeep-dev
+
+---
+
+⭐ If you found this project helpful, consider giving it a **Star** on GitHub.
